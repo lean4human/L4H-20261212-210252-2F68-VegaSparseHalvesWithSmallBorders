@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "If the larger neighborhood already has floor half size, it contains an independent half. Otherwise twice the missing size fits in the border.",
+      "clause": "source-claim",
+      "conclusion": "A regular sparse half is returned. No need to contain a designated whole border is asserted.",
+      "definitions": "Cycle vertices are detected by their class labels under the map. The three border bounds are separate.",
+      "dependencies": "The Andrásfai half theorem supplies a subset of the border with at most two twenty-fifths times the squared added size.",
+      "hypotheses": "Only cycle vertices need to exceed one-third degree. No degree condition is imposed on the centers or border vertices.",
+      "nonvacuity": "Small borders and large cycle degree can coexist, such as a full base with large center weights and fixed small border classes.",
+      "quantifiers": "The statement treats every blow-up, both deletions and every retained cycle vertex and border color.",
+      "scope_and_credit": "The target represents Proposition four point five without importing the stronger assumptions of Proposition four point four.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d7b9d1100e6369a0aeff275988da976b3c7db9d46441aad1a9b7e0eeec6df202",
+  "repository": "lean4human/L4H-20261212-210252-2F68-VegaSparseHalvesWithSmallBorders",
+  "reviewer_operation": "site-review-n0IMeKw4rh44omZgkTc3aYue2_IgzGsRedpcRJakN_U",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. A regular sparse half is returned. No need to contain a designated whole border is asserted. The target represents Proposition four point five without importing the stronger assumptions of Proposition four point four. The source location is Section 4, page 8, Proposition 4.5. Only cycle vertices need to exceed one-third degree. No degree condition is imposed on the centers or border vertices.",
+  "source_digest": "ee9a75cfbb9cee1d4ac82757579909a25935dc497c0c071a30986a8067553593",
+  "target_id": "proposition"
+}
