@@ -24,6 +24,30 @@
           "value": "使Vega 图边界较小时的稀疏半集成为可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "The half size uses integer division, including odd orders and the smallest allowed base index.",
+        "correspondence": {
+          "conclusion": "If every cycle-class vertex of a Vega blow-up has degree greater than $n/3$ and every border has size at most $5n/48$, the graph has a sparse half.",
+          "correspondence": "The Lean graph uses a finite vertex type and counts distinct edges in the induced graph. Base vertices and their deleted cases are represented directly.",
+          "definitions": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.",
+          "hypotheses": "The displayed assumptions are quantified before the claimed bound, incidence invariant or existence statement.",
+          "reviewer": "site-review-n0IMeKw4rh44omZgkTc3aYue2_IgzGsRedpcRJakN_U",
+          "scope": "Only the degrees on the cycle classes are assumed in this proposition.",
+          "source_statement": "Read the quoted clause in Section 4, page 8, Proposition 4.5 of the fixed edition."
+        },
+        "dependencies": "Mathlib finite simple graphs, finsets, finite cardinality, and rational arithmetic.",
+        "domains": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.",
+        "evidence": {
+          "audit_sha256": "566059d42f504a4b9430d600844d9a0453556c16ebdb0a748588f627db67521b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d7b9d1100e6369a0aeff275988da976b3c7db9d46441aad1a9b7e0eeec6df202"
+        },
+        "nonvacuity": "An order-thirty-two blow-up of the variant omitting the second center has two border parts of total size three and a third of size two. Its cycle-class degrees are each at least eleven, so every border and cycle degree condition holds.",
+        "preparer": "site-publication-8abb70b5b940baa4025e8f42e5dff8ee1d9bd92c",
+        "reviewer": "site-review-n0IMeKw4rh44omZgkTc3aYue2_IgzGsRedpcRJakN_U",
+        "source_sha256": "ee9a75cfbb9cee1d4ac82757579909a25935dc497c0c071a30986a8067553593",
+        "target_digest": "99ca2557974d2cb7b98b87f0398da2f065ea8a5a43e4af4cb3bafb3bd676c949"
+      },
       "source": {
         "authors": [
           "César Bispo",
@@ -36,7 +60,7 @@
         "revision": "8abb70b5b940baa4025e8f42e5dff8ee1d9bd92c",
         "sha256": "ee9a75cfbb9cee1d4ac82757579909a25935dc497c0c071a30986a8067553593"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "99ca2557974d2cb7b98b87f0398da2f065ea8a5a43e4af4cb3bafb3bd676c949"
     }
   }
