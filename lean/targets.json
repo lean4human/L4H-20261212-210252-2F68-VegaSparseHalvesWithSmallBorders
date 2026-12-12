@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F68-VegaSparseHalvesWithSmallBorders",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "If every cycle-class vertex of a Vega blow-up has degree greater than $n/3$ and every border has size at most $5n/48$, the graph has a sparse half.",
+          "title": "Sparse halves when all Vega borders are small",
+          "value": "Only the degrees on the cycle classes are assumed in this proposition."
+        },
+        "zh": {
+          "statement": "若 Vega 吹胀图中每个环类顶点的度都大于 $n/3$，且每个边界大小至多为 $5n/48$，则该图有稀疏半集。",
+          "title": "Vega 图边界较小时的稀疏半集",
+          "value": "使Vega 图边界较小时的稀疏半集成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 4, page 8, Proposition 4.5",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "8abb70b5b940baa4025e8f42e5dff8ee1d9bd92c",
+        "sha256": "ee9a75cfbb9cee1d4ac82757579909a25935dc497c0c071a30986a8067553593"
+      },
+      "state": "preparing",
+      "target_digest": "99ca2557974d2cb7b98b87f0398da2f065ea8a5a43e4af4cb3bafb3bd676c949"
+    }
+  }
 }
